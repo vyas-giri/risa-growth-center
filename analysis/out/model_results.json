@@ -1,0 +1,192 @@
+{
+ "base": {
+  "summary": {
+   "scenario": "base",
+   "identified_people": 3526,
+   "registrants": 2962,
+   "confirmed": 2700,
+   "campaign_visitors": 2313,
+   "waitlist_recovered": 40,
+   "walkins": 125,
+   "verified_visitors": 2478,
+   "spend": 265000,
+   "reserve_unspent": 35000,
+   "cost_per_visitor": 107,
+   "daily_peak_est": 1729
+  },
+  "channels": [
+   {
+    "channel": "College Partnerships",
+    "spend": 60000,
+    "people": 859.801,
+    "registrants": 773.821,
+    "confirmed": 722.233,
+    "show_rate_2025": 0.917,
+    "show_rate_plan": 0.929,
+    "visitors": 671.075,
+    "cost_per_visitor": 89.409
+   },
+   {
+    "channel": "Campus Ambassadors",
+    "spend": 60000,
+    "people": 797.802,
+    "registrants": 691.429,
+    "confirmed": 638.242,
+    "show_rate_2025": 0.812,
+    "show_rate_plan": 0.841,
+    "visitors": 536.522,
+    "cost_per_visitor": 111.831
+   },
+   {
+    "channel": "Student Referrals",
+    "spend": 35000,
+    "people": 675.587,
+    "registrants": 576.721,
+    "confirmed": 527.287,
+    "show_rate_2025": 0.859,
+    "show_rate_plan": 0.88,
+    "visitors": 464.26,
+    "cost_per_visitor": 75.389
+   },
+   {
+    "channel": "Community Groups",
+    "spend": 20000,
+    "people": 298.077,
+    "registrants": 238.462,
+    "confirmed": 220.577,
+    "show_rate_2025": 0.892,
+    "show_rate_plan": 0.908,
+    "visitors": 200.308,
+    "cost_per_visitor": 99.846
+   },
+   {
+    "channel": "Organic Search",
+    "spend": 15000,
+    "people": 305.934,
+    "registrants": 263.736,
+    "confirmed": 237.363,
+    "show_rate_2025": 0.867,
+    "show_rate_plan": 0.887,
+    "visitors": 210.462,
+    "cost_per_visitor": 71.272
+   },
+   {
+    "channel": "Paid Social",
+    "spend": 45000,
+    "people": 464.516,
+    "registrants": 329.032,
+    "confirmed": 280.645,
+    "show_rate_2025": 0.586,
+    "show_rate_plan": 0.648,
+    "visitors": 181.935,
+    "cost_per_visitor": 247.34
+   },
+   {
+    "channel": "Creator Partners",
+    "spend": 15000,
+    "people": 124.576,
+    "registrants": 88.983,
+    "confirmed": 73.729,
+    "show_rate_2025": 0.603,
+    "show_rate_plan": 0.663,
+    "visitors": 48.877,
+    "cost_per_visitor": 306.892
+   }
+  ]
+ },
+ "stretch": {
+  "summary": {
+   "scenario": "stretch",
+   "identified_people": 4237,
+   "registrants": 3579,
+   "confirmed": 3268,
+   "campaign_visitors": 2900,
+   "waitlist_recovered": 70,
+   "walkins": 250,
+   "verified_visitors": 3220,
+   "spend": 300000,
+   "reserve_unspent": 0,
+   "cost_per_visitor": 93,
+   "daily_peak_est": 2246
+  },
+  "channels": [
+   {
+    "channel": "College Partnerships",
+    "spend": 95000,
+    "people": 1397.616,
+    "registrants": 1257.854,
+    "confirmed": 1173.997,
+    "show_rate_2025": 0.917,
+    "show_rate_plan": 0.942,
+    "visitors": 1105.514,
+    "cost_per_visitor": 85.933
+   },
+   {
+    "channel": "Campus Ambassadors",
+    "spend": 60000,
+    "people": 823.602,
+    "registrants": 713.789,
+    "confirmed": 658.882,
+    "show_rate_2025": 0.812,
+    "show_rate_plan": 0.869,
+    "visitors": 572.404,
+    "cost_per_visitor": 104.821
+   },
+   {
+    "channel": "Student Referrals",
+    "spend": 35000,
+    "people": 710.229,
+    "registrants": 606.293,
+    "confirmed": 554.325,
+    "show_rate_2025": 0.859,
+    "show_rate_plan": 0.902,
+    "visitors": 499.759,
+    "cost_per_visitor": 70.034
+   },
+   {
+    "channel": "Community Groups",
+    "spend": 20000,
+    "people": 304.348,
+    "registrants": 243.478,
+    "confirmed": 225.217,
+    "show_rate_2025": 0.892,
+    "show_rate_plan": 0.924,
+    "visitors": 208.174,
+    "cost_per_visitor": 96.074
+   },
+   {
+    "channel": "Organic Search",
+    "spend": 15000,
+    "people": 308.012,
+    "registrants": 265.528,
+    "confirmed": 238.975,
+    "show_rate_2025": 0.867,
+    "show_rate_plan": 0.907,
+    "visitors": 216.671,
+    "cost_per_visitor": 69.229
+   },
+   {
+    "channel": "Paid Social",
+    "spend": 45000,
+    "people": 546.49,
+    "registrants": 387.097,
+    "confirmed": 330.171,
+    "show_rate_2025": 0.586,
+    "show_rate_plan": 0.71,
+    "visitors": 234.535,
+    "cost_per_visitor": 191.869
+   },
+   {
+    "channel": "Creator Partners",
+    "spend": 15000,
+    "people": 146.56,
+    "registrants": 104.686,
+    "confirmed": 86.74,
+    "show_rate_2025": 0.603,
+    "show_rate_plan": 0.722,
+    "visitors": 62.662,
+    "cost_per_visitor": 239.379
+   }
+  ]
+ }
+}

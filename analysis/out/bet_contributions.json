@@ -1,0 +1,54 @@
+{
+ "base": {
+  "College partnerships": {
+   "visitors": 277,
+   "spend_delta": 29000
+  },
+  "Show-up engine": {
+   "visitors": 108,
+   "spend_delta": 15000
+  },
+  "Referral loop": {
+   "visitors": 178,
+   "spend_delta": 16000
+  },
+  "Ambassador pay-per-attendee": {
+   "visitors": 129,
+   "spend_delta": 18000
+  },
+  "Paid cut to retargeting": {
+   "visitors": -306,
+   "spend_delta": -92000
+  },
+  "Organic + community (maintain)": {
+   "visitors": 42,
+   "spend_delta": 5000
+  }
+ },
+ "stretch": {
+  "College partnerships": {
+   "visitors": 691,
+   "spend_delta": 64000
+  },
+  "Show-up engine": {
+   "visitors": 353,
+   "spend_delta": 15000
+  },
+  "Referral loop": {
+   "visitors": 201,
+   "spend_delta": 16000
+  },
+  "Ambassador pay-per-attendee": {
+   "visitors": 145,
+   "spend_delta": 18000
+  },
+  "Paid cut to retargeting": {
+   "visitors": -269,
+   "spend_delta": -92000
+  },
+  "Organic + community (maintain)": {
+   "visitors": 48,
+   "spend_delta": 5000
+  }
+ }
+}
