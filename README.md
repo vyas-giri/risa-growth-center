@@ -225,7 +225,7 @@ PGLITE_DIR=.pglite GEMINI_API_KEY=your_key npm run dev   # http://localhost:3000
 
 | Variable | Default | Purpose |
 | --- | --- | --- |
-| `LLM_MODEL` | `gemini-2.5-flash` | Which Gemini model to use |
+| `LLM_MODEL` | `gemini-3.8-flash` | Which Gemini model to use |
 | `LLM_BASE_URL` + `LLM_API_KEY` | Gemini | Point at any other OpenAI-compatible provider |
 
 ## 9. Testing

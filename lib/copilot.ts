@@ -19,7 +19,7 @@ export const OPENAI_TOOLS = TOOL_SPECS.map((t) => ({ type: "function" as const, 
 export function llmFromEnv(): LLM {
   const key = process.env.LLM_API_KEY || process.env.GEMINI_API_KEY;
   const base = process.env.LLM_BASE_URL || "https://generativelanguage.googleapis.com/v1beta/openai";
-  const model = process.env.LLM_MODEL || "gemini-2.5-flash";
+  const model = process.env.LLM_MODEL || "gemini-3.8-flash";
   if (!key) {
     return async () => {
       throw new Error("No LLM key configured. Set GEMINI_API_KEY (free from Google AI Studio) in the environment.");
